@@ -1,0 +1,5 @@
+1) Crea cuenta en github.com y un repositorio nuevo (publico o privado).
+2) Sube TODO el contenido de esta carpeta (incluida la carpeta oculta .github).
+3) Ve a la pestana Actions > "Build APK" > Run workflow.
+4) Cuando termine (unos 5-8 min), entra a la ejecucion y baja "chasm-apk" en Artifacts.
+5) Descomprime, pasa el .apk al celular e instalalo (permite "origenes desconocidos").
